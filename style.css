@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d0d0d;
+    background-image: radial-gradient(circle at top, #1a1a1a 0%, #0d0d0d 60%, #000000 100%);
+    color: #e0e0e0;
+    font-family: 'Georgia', serif;
+}
+
+header {
+    background-color: #000;
+    border-bottom: 2px solid #8b0000;
+    padding: 12px 20px;
+}
+
+.menu a {
+    color: #c9a24b;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+
+
+.conteudo {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.titulo {
+    font-size: 2.5rem;
+    color: #f2f2f2;
+    text-shadow: 2px 2px 6px #000;
+    margin-bottom: 10px;
+}
+
+.descricao {
+    color: #aaa;
+    margin-bottom: 40px;
+}
+
+.jogos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.jogo {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 380px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+
+
+.jogo img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.jogo h2 {
+    padding: 15px;
+    font-size: 1.2rem;
+    color: #f2f2f2;
+    border-top: 1px solid #333;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #000;
+    border-top: 2px solid #8b0000;
+    margin-top: 40px;
+}
+
+.autor {
+    color: #888;
+    font-size: 0.9rem;
+}
