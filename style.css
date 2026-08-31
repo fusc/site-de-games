@@ -68,6 +68,10 @@ header {
     height: 220px;
     object-fit: cover;
     display: block;
+    transition: 0.3s;
+}
+.jogo:hover {
+    transform: scale(1.2);
 }
 
 .jogo h2 {
@@ -88,4 +92,10 @@ footer {
 .autor {
     color: #888;
     font-size: 0.9rem;
+}
+img/MW4-REVEAL-TOUT.jpg{
+     transition: 0.3s;
+}
+.img/MW4-REVEAL-TOUT:hover {
+    transform: scale(1.2);
 }
